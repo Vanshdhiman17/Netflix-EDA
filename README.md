@@ -140,37 +140,37 @@ The project includes the following visualizations:
 
 ### Movies vs TV Shows
 
-![Movies vs TV Shows](images/movies_vs_tvshows.png)
+![Movies vs TV Shows](movies_vs_tvshows.png)
 
 ---
 
 ### Top 10 Countries
 
-![Top Countries](images/top_10_countries.png)
+![Top Countries](top_countries.png)
 
 ---
 
 ### Rating Distribution
 
-![Rating Distribution](images/rating_distribution.png)
+![Rating Distribution](rating_distribution.png)
 
 ---
 
 ### Top Genres
 
-![Top Genres](images/top_genres.png)
+![Top Genres](top_genres.png)
 
 ---
 
 ### Release Year Trend
 
-![Release Year Trend](images/release_year_trend.png)
+![Release Year Trend](content_growth.png)
 
 ---
 
 ### Genre Trends
 
-![Genre Trends](images/genre_trends.png)
+![Genre Trends](genre_trend.png)
 
 ---
 
